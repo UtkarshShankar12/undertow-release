@@ -1,5 +1,5 @@
 # Undertow
-[Listen to the single](https://utkarshshankar12.github.io/undertow-release/)
+[Preview the single via GitHack](https://raw.githack.com/UtkarshShankar12/undertow-release/main/index.html)
 
 A one-page music release for a fictional artist, Mira Vale, on Drift Records. Includes an original instrumental, artwork, credits, sharing and direct MP3 and PNG downloads.
 
@@ -15,3 +15,4 @@ To regenerate the music and waveform, install NumPy, SciPy and SoundFile 0.13+ w
 
 ## Next
 Move release metadata into one editable file and add a studio preview so artists can check their artwork and credits before publishing.
+

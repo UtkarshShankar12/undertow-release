@@ -46,7 +46,7 @@ sound.onclick = () => {
   sound.setAttribute('aria-label', audio.muted ? 'Unmute' : 'Mute');
 };
 get('#share').onclick = async () => {
-  const url = location.protocol === 'file:' ? 'https://utkarshshankar12.github.io/undertow-release/' : location.href.split('#')[0];
+  const url = location.protocol === 'file:' ? 'https://raw.githack.com/UtkarshShankar12/undertow-release/main/index.html' : location.href.split('#')[0];
   try {
     if (navigator.share) await navigator.share({title:document.title,url});
     else { await navigator.clipboard.writeText(url); notify('Release link copied'); }
@@ -54,3 +54,4 @@ get('#share').onclick = async () => {
     if (err.name !== 'AbortError') prompt('Copy release link',url);
   }
 };
+
